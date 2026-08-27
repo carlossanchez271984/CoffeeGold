@@ -1,4 +1,4 @@
-<img width="1408" height="768" alt="1000008936" src="https://github.com/user-attachments/assets/130c4937-79f4-4de0-b5c3-93c51afe7653" />
+<img width="1408" height="768" alt="1000008996" src="https://github.com/user-attachments/assets/5d3916d7-f9ba-4af6-a566-e4ca7b3edc2f" />
 ¡Bienvenido a Coffee Gold, la experiencia de simulación y gestión de granjas de café más interactiva y gratificante!
 Conviértete en un auténtico productor cafetalero:
 🌱 Cultiva y Cuida: Siembra tus plantas de café, administra el riego, aplica fertilizantes y protege tus parcelas para obtener cosechas de máxima calidad.
