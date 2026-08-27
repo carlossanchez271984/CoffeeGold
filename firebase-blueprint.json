@@ -1,0 +1,64 @@
+{
+  "entities": {
+    "User": {
+      "title": "User",
+      "description": "User profile and account balances",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "maxLength": 128 },
+        "email": { "type": "string", "maxLength": 256 },
+        "name": { "type": "string", "maxLength": 128 },
+        "avatar": { "type": "string", "maxLength": 512 },
+        "goldBalance": { "type": "number" },
+        "usdBalance": { "type": "number" },
+        "twoFactorEnabled": { "type": "boolean" },
+        "createdAt": { "type": "string" }
+      },
+      "required": ["uid", "email"]
+    },
+    "FarmPlot": {
+      "title": "FarmPlot",
+      "description": "Individual coffee crop plot for a user",
+      "type": "object",
+      "properties": {
+        "plotNumber": { "type": "number" },
+        "plantVarietyId": { "type": "string", "maxLength": 64 },
+        "plantedAt": { "type": "string" },
+        "lastHarvestedAt": { "type": "string" },
+        "unharvestedGold": { "type": "number" },
+        "waterLevel": { "type": "number" },
+        "fertilizerLevel": { "type": "number" },
+        "healthPercent": { "type": "number" }
+      },
+      "required": ["plotNumber"]
+    },
+    "Transaction": {
+      "title": "Transaction",
+      "description": "Financial and gold movement ledger entry",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "maxLength": 128 },
+        "type": { "type": "string", "maxLength": 64 },
+        "description": { "type": "string", "maxLength": 256 },
+        "amountGold": { "type": "number" },
+        "amountUSD": { "type": "number" },
+        "createdAt": { "type": "string" }
+      },
+      "required": ["userId", "type", "description"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/User" },
+      "description": "User profile collection"
+    },
+    "/users/{userId}/farmPlots/{plotId}": {
+      "schema": { "$ref": "#/entities/FarmPlot" },
+      "description": "User farm plots subcollection"
+    },
+    "/users/{userId}/transactions/{transactionId}": {
+      "schema": { "$ref": "#/entities/Transaction" },
+      "description": "User transaction history"
+    }
+  }
+}

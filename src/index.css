@@ -1,0 +1,306 @@
+@import "tailwindcss";
+
+@layer base {
+  html, body {
+    background-color: #0c0c08;
+    color: #f5f5f4;
+    overflow-x: hidden;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    transition: background-color 0.3s ease, color 0.3s ease;
+  }
+  #root {
+    min-height: 100vh;
+    background-color: #0c0c08;
+    overflow-x: hidden;
+    width: 100%;
+    transition: background-color 0.3s ease;
+  }
+}
+
+/* Day Theme Styles (Tonos crema y verde claro) */
+html.theme-day,
+body.theme-day {
+  background-color: #f6f3eb !important;
+  color: #1a2e22 !important;
+}
+
+html.theme-day #root {
+  background-color: #f6f3eb !important;
+}
+
+/* Background container overrides for Day theme */
+html.theme-day .bg-\[\#0c0c08\] {
+  background-color: #eee8da !important;
+}
+
+html.theme-day .bg-\[\#14140f\] {
+  background-color: #fcfbf6 !important;
+}
+
+html.theme-day .bg-\[\#12120e\] {
+  background-color: #f4efdf !important;
+}
+
+html.theme-day .bg-\[\#1a1a12\] {
+  background-color: #eaf4ed !important;
+}
+
+html.theme-day .bg-\[\#0f0f0a\] {
+  background-color: #e2f0e5 !important;
+}
+
+html.theme-day .bg-[#14140f] {
+  background-color: #fcfbf6 !important;
+}
+
+html.theme-day .bg-[#0c0c08] {
+  background-color: #eee8da !important;
+}
+
+html.theme-day .bg-stone-900,
+html.theme-day .bg-stone-950 {
+  background-color: #e7e1d2 !important;
+}
+
+/* Text overrides in Day theme */
+html.theme-day .text-white {
+  color: #15291b !important;
+}
+
+html.theme-day .text-gray-200 {
+  color: #223a2a !important;
+}
+
+html.theme-day .text-gray-300 {
+  color: #2e4838 !important;
+}
+
+html.theme-day .text-gray-400 {
+  color: #4b6654 !important;
+}
+
+html.theme-day .text-gray-500 {
+  color: #63806d !important;
+}
+
+/* Border overrides in Day theme */
+html.theme-day .border-white\/5 {
+  border-color: rgba(30, 60, 40, 0.12) !important;
+}
+
+html.theme-day .border-white\/10 {
+  border-color: rgba(30, 60, 40, 0.18) !important;
+}
+
+html.theme-day .border-white\/15,
+html.theme-day .border-white\/20 {
+  border-color: rgba(30, 60, 40, 0.24) !important;
+}
+
+/* Background alpha overrides in Day theme */
+html.theme-day .bg-white\/5 {
+  background-color: rgba(30, 60, 40, 0.06) !important;
+}
+
+html.theme-day .bg-white\/10 {
+  background-color: rgba(30, 60, 40, 0.1) !important;
+}
+
+html.theme-day .bg-white\/20 {
+  background-color: rgba(30, 60, 40, 0.16) !important;
+}
+
+/* Modal Backdrops */
+html.theme-day .bg-black\/80 {
+  background-color: rgba(30, 45, 35, 0.65) !important;
+}
+
+/* Custom Keyframes for Plant Growth Cycles and Harvest Sparkles */
+
+@keyframes plantSway {
+  0%, 100% {
+    transform: rotate(0deg) scale(1);
+  }
+  50% {
+    transform: rotate(1.8deg) scale(1.025) translateY(-3px);
+  }
+}
+
+@keyframes harvestSparkle {
+  0% {
+    transform: scale(0.6) rotate(0deg);
+    opacity: 0.3;
+    filter: drop-shadow(0 0 2px rgba(251, 191, 36, 0.8));
+  }
+  50% {
+    transform: scale(1.3) rotate(180deg);
+    opacity: 1;
+    filter: drop-shadow(0 0 8px rgba(251, 191, 36, 1));
+  }
+  100% {
+    transform: scale(0.6) rotate(360deg);
+    opacity: 0.3;
+    filter: drop-shadow(0 0 2px rgba(251, 191, 36, 0.8));
+  }
+}
+
+@keyframes sparkleFloat {
+  0% {
+    transform: translateY(4px) scale(0.7);
+    opacity: 0;
+  }
+  50% {
+    transform: translateY(-8px) scale(1.25);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(-22px) scale(0.5);
+    opacity: 0;
+  }
+}
+
+@keyframes goldGlowPulse {
+  0%, 100% {
+    box-shadow: 0 0 12px rgba(234, 179, 8, 0.2), inset 0 0 10px rgba(234, 179, 8, 0.1);
+    border-color: rgba(234, 179, 8, 0.4);
+  }
+  50% {
+    box-shadow: 0 0 28px rgba(234, 179, 8, 0.55), inset 0 0 20px rgba(234, 179, 8, 0.25);
+    border-color: rgba(251, 191, 36, 0.9);
+  }
+}
+
+@keyframes growthCyclePulse {
+  0%, 100% {
+    transform: scale(1);
+    box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.4);
+  }
+  50% {
+    transform: scale(1.03);
+    box-shadow: 0 0 0 8px rgba(34, 197, 94, 0);
+  }
+}
+
+@keyframes shimmerSweep {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(200%);
+  }
+}
+
+@keyframes goldenRay {
+  0%, 100% {
+    opacity: 0.2;
+    transform: scale(0.95);
+  }
+  50% {
+    opacity: 0.7;
+    transform: scale(1.05);
+  }
+}
+
+/* Helper Utility Classes for Keyframe Animations */
+.animate-plant-sway {
+  animation: plantSway 6s ease-in-out infinite;
+}
+
+.animate-harvest-sparkle {
+  animation: harvestSparkle 2s ease-in-out infinite;
+}
+
+.animate-sparkle-float-1 {
+  animation: sparkleFloat 2.4s ease-out infinite;
+  animation-delay: 0s;
+}
+
+.animate-sparkle-float-2 {
+  animation: sparkleFloat 2.4s ease-out infinite;
+  animation-delay: 0.8s;
+}
+
+.animate-sparkle-float-3 {
+  animation: sparkleFloat 2.4s ease-out infinite;
+  animation-delay: 1.6s;
+}
+
+.animate-gold-glow-pulse {
+  animation: goldGlowPulse 2.5s ease-in-out infinite;
+}
+
+.animate-growth-pulse {
+  animation: growthCyclePulse 3s ease-in-out infinite;
+}
+
+.animate-shimmer-sweep {
+  animation: shimmerSweep 3s linear infinite;
+}
+
+/* Fruit to Gold Coin Transformation Animation */
+@keyframes coinFruitMorph {
+  0% {
+    transform: scale(0.6) translateY(0);
+    opacity: 0;
+    filter: brightness(1);
+  }
+  30% {
+    transform: scale(1.4) translateY(-15px) rotate(15deg);
+    opacity: 1;
+    filter: brightness(1.8) drop-shadow(0 0 12px rgba(251, 191, 36, 1));
+  }
+  80% {
+    transform: scale(1.1) translateY(-50px) rotate(180deg);
+    opacity: 0.9;
+    filter: brightness(2) drop-shadow(0 0 20px rgba(234, 179, 8, 1));
+  }
+  100% {
+    transform: scale(0.3) translateY(-90px) rotate(360deg);
+    opacity: 0;
+  }
+}
+
+@keyframes waterSplash {
+  0% {
+    transform: translateY(-20px) scale(0.5);
+    opacity: 1;
+  }
+  50% {
+    transform: translateY(10px) scale(1.2);
+    opacity: 0.9;
+  }
+  100% {
+    transform: translateY(35px) scale(1.5);
+    opacity: 0;
+  }
+}
+
+@keyframes fertilizerDust {
+  0% {
+    transform: translateY(20px) scale(0.5);
+    opacity: 0;
+  }
+  50% {
+    transform: translateY(-10px) scale(1.3);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(-35px) scale(0.8);
+    opacity: 0;
+  }
+}
+
+.animate-coin-morph {
+  animation: coinFruitMorph 1.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-water-splash {
+  animation: waterSplash 1.2s ease-out forwards;
+}
+
+.animate-fertilizer-dust {
+  animation: fertilizerDust 1.5s ease-out forwards;
+}
+

@@ -1,0 +1,8 @@
+{
+  "name": "Remix Café Oro - Granja Virtual Monetizada",
+  "description": "Plataforma Game-Fi de granja virtual de café. Compra plantas, mantén tus cultivos con agua y fertilizante, cosecha monedas de oro y retira ganancias reales a USD.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

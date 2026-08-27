@@ -1,0 +1,263 @@
+{
+  "users": [
+    {
+      "id": "usr_demo_123",
+      "email": "carlossanchez271984@gmail.com",
+      "name": "Carlos Sánchez",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150&auto=format&fit=crop&q=80",
+      "goldBalance": 3219,
+      "usdBalance": 15.5,
+      "goldExchangeRate": 100,
+      "is2FAEnabled": false,
+      "authProvider": "email",
+      "createdAt": "2026-08-10T19:11:51.308Z",
+      "passwordHash": "$2b$08$PfuXlVTgoFcGqoVPTOz0ouv9Y7DwkSMbjb7.MYDZdhZtc1n3ttGuO"
+    }
+  ],
+  "plots": {
+    "usr_demo_123": [
+      {
+        "id": 1,
+        "userId": "usr_demo_123",
+        "plantVarietyId": null,
+        "plantName": null,
+        "plantedAt": null,
+        "lastHarvestedAt": null,
+        "unharvestedGold": 0,
+        "waterLevel": 0,
+        "fertilizerLevel": 0,
+        "waterExpiresAt": null,
+        "fertilizerExpiresAt": null,
+        "totalLifetimeHarvestedGold": 0
+      },
+      {
+        "id": 2,
+        "userId": "usr_demo_123",
+        "plantVarietyId": null,
+        "plantName": null,
+        "plantedAt": null,
+        "lastHarvestedAt": null,
+        "unharvestedGold": 0,
+        "waterLevel": 0,
+        "fertilizerLevel": 0,
+        "waterExpiresAt": null,
+        "fertilizerExpiresAt": null,
+        "totalLifetimeHarvestedGold": 0
+      },
+      {
+        "id": 3,
+        "userId": "usr_demo_123",
+        "plantVarietyId": null,
+        "plantName": null,
+        "plantedAt": null,
+        "lastHarvestedAt": null,
+        "unharvestedGold": 0,
+        "waterLevel": 0,
+        "fertilizerLevel": 0,
+        "waterExpiresAt": null,
+        "fertilizerExpiresAt": null,
+        "totalLifetimeHarvestedGold": 0
+      },
+      {
+        "id": 4,
+        "userId": "usr_demo_123",
+        "plantVarietyId": null,
+        "plantName": null,
+        "plantedAt": null,
+        "lastHarvestedAt": null,
+        "unharvestedGold": 0,
+        "waterLevel": 0,
+        "fertilizerLevel": 0,
+        "waterExpiresAt": null,
+        "fertilizerExpiresAt": null,
+        "totalLifetimeHarvestedGold": 0
+      },
+      {
+        "id": 5,
+        "userId": "usr_demo_123",
+        "plantVarietyId": null,
+        "plantName": null,
+        "plantedAt": null,
+        "lastHarvestedAt": null,
+        "unharvestedGold": 0,
+        "waterLevel": 0,
+        "fertilizerLevel": 0,
+        "waterExpiresAt": null,
+        "fertilizerExpiresAt": null,
+        "totalLifetimeHarvestedGold": 0
+      },
+      {
+        "id": 6,
+        "userId": "usr_demo_123",
+        "plantVarietyId": null,
+        "plantName": null,
+        "plantedAt": null,
+        "lastHarvestedAt": null,
+        "unharvestedGold": 0,
+        "waterLevel": 0,
+        "fertilizerLevel": 0,
+        "waterExpiresAt": null,
+        "fertilizerExpiresAt": null,
+        "totalLifetimeHarvestedGold": 0
+      },
+      {
+        "id": 7,
+        "userId": "usr_demo_123",
+        "plantVarietyId": null,
+        "plantName": null,
+        "plantedAt": null,
+        "lastHarvestedAt": null,
+        "unharvestedGold": 0,
+        "waterLevel": 0,
+        "fertilizerLevel": 0,
+        "waterExpiresAt": null,
+        "fertilizerExpiresAt": null,
+        "totalLifetimeHarvestedGold": 0
+      },
+      {
+        "id": 8,
+        "userId": "usr_demo_123",
+        "plantVarietyId": null,
+        "plantName": null,
+        "plantedAt": null,
+        "lastHarvestedAt": null,
+        "unharvestedGold": 0,
+        "waterLevel": 0,
+        "fertilizerLevel": 0,
+        "waterExpiresAt": null,
+        "fertilizerExpiresAt": null,
+        "totalLifetimeHarvestedGold": 0
+      },
+      {
+        "id": 9,
+        "userId": "usr_demo_123",
+        "plantVarietyId": null,
+        "plantName": null,
+        "plantedAt": null,
+        "lastHarvestedAt": null,
+        "unharvestedGold": 0,
+        "waterLevel": 0,
+        "fertilizerLevel": 0,
+        "waterExpiresAt": null,
+        "fertilizerExpiresAt": null,
+        "totalLifetimeHarvestedGold": 0
+      },
+      {
+        "id": 10,
+        "userId": "usr_demo_123",
+        "plantVarietyId": null,
+        "plantName": null,
+        "plantedAt": null,
+        "lastHarvestedAt": null,
+        "unharvestedGold": 0,
+        "waterLevel": 0,
+        "fertilizerLevel": 0,
+        "waterExpiresAt": null,
+        "fertilizerExpiresAt": null,
+        "totalLifetimeHarvestedGold": 0
+      },
+      {
+        "id": 11,
+        "userId": "usr_demo_123",
+        "plantVarietyId": null,
+        "plantName": null,
+        "plantedAt": null,
+        "lastHarvestedAt": null,
+        "unharvestedGold": 0,
+        "waterLevel": 0,
+        "fertilizerLevel": 0,
+        "waterExpiresAt": null,
+        "fertilizerExpiresAt": null,
+        "totalLifetimeHarvestedGold": 0
+      },
+      {
+        "id": 12,
+        "userId": "usr_demo_123",
+        "plantVarietyId": null,
+        "plantName": null,
+        "plantedAt": null,
+        "lastHarvestedAt": null,
+        "unharvestedGold": 0,
+        "waterLevel": 0,
+        "fertilizerLevel": 0,
+        "waterExpiresAt": null,
+        "fertilizerExpiresAt": null,
+        "totalLifetimeHarvestedGold": 0
+      }
+    ]
+  },
+  "inventories": {
+    "usr_demo_123": [
+      {
+        "supplyId": "water_basic",
+        "quantity": 2
+      },
+      {
+        "supplyId": "fertilizer_compost",
+        "quantity": 2
+      },
+      {
+        "supplyId": "seed_fnc",
+        "quantity": 1
+      }
+    ]
+  },
+  "transactions": [
+    {
+      "id": "tx_harvest_1786391056025",
+      "userId": "usr_demo_123",
+      "type": "harvest",
+      "amountUSD": 3.95,
+      "amountGold": 395,
+      "status": "completed",
+      "paymentMethod": "system",
+      "createdAt": "2026-08-10T19:44:16.025Z",
+      "referenceNote": "Cosecha de 395 Monedas de Oro"
+    },
+    {
+      "id": "tx_harvest_1786390992387",
+      "userId": "usr_demo_123",
+      "type": "harvest",
+      "amountUSD": 0.04,
+      "amountGold": 4,
+      "status": "completed",
+      "paymentMethod": "system",
+      "createdAt": "2026-08-10T19:43:12.387Z",
+      "referenceNote": "Cosecha de 4 Monedas de Oro"
+    },
+    {
+      "id": "tx_harvest_1786390752168",
+      "userId": "usr_demo_123",
+      "type": "harvest",
+      "amountUSD": 3.2,
+      "amountGold": 320,
+      "status": "completed",
+      "paymentMethod": "system",
+      "createdAt": "2026-08-10T19:39:12.168Z",
+      "referenceNote": "Cosecha de 320 Monedas de Oro"
+    },
+    {
+      "id": "tx_init_1",
+      "userId": "usr_demo_123",
+      "type": "buy_plant",
+      "amountUSD": 10,
+      "amountGold": 1000,
+      "status": "completed",
+      "paymentMethod": "stripe",
+      "createdAt": "2026-08-08T19:11:51.348Z",
+      "referenceNote": "Compra de parcela 1 - Café Robusta"
+    },
+    {
+      "id": "tx_init_2",
+      "userId": "usr_demo_123",
+      "type": "harvest",
+      "amountUSD": 4.5,
+      "amountGold": 450,
+      "status": "completed",
+      "paymentMethod": "system",
+      "createdAt": "2026-08-09T19:11:51.348Z",
+      "referenceNote": "Cosecha de Frutos de Oro"
+    }
+  ],
+  "withdrawals": []
+}
